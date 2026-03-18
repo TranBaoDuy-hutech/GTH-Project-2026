@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Tech Hub</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; color: #333; }
+
+    nav {
+      background: #145a32;
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav .logo { color: white; font-size: 1.4rem; font-weight: bold; }
+    nav ul { list-style: none; display: flex; gap: 28px; }
+    nav ul a { color: white; text-decoration: none; font-size: 0.95rem; }
+
+    .hero {
+      background: linear-gradient(135deg, #1a6b3a, #2d9e5f);
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+    }
+    .hero h1 { font-size: 2.8rem; margin-bottom: 18px; }
+    .hero p  { font-size: 1.2rem; opacity: 0.9; margin-bottom: 32px; }
+    .hero-btn {
+      background: white;
+      color: #1a6b3a;
+      padding: 14px 36px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    .solutions {
+      padding: 70px 40px;
+      background: #f4f9f6;
+      text-align: center;
+    }
+    .solutions h2 { font-size: 2rem; color: #145a32; margin-bottom: 12px; }
+    .solutions .sub { color: #666; margin-bottom: 40px; }
+    .cards { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; }
+    .card {
+      background: white;
+      border-radius: 14px;
+      padding: 36px 24px;
+      width: 240px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+      transition: transform 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .card-icon { font-size: 3rem; margin-bottom: 14px; }
+    .card h3 { color: #1a6b3a; margin-bottom: 10px; font-size: 1.1rem; }
+    .card p  { color: #666; font-size: 0.9rem; line-height: 1.6; }
+
+    .contact {
+      padding: 70px 20px;
+      background: white;
+    }
+    .contact h2 {
+      font-size: 2rem; color: #145a32;
+      margin-bottom: 8px; text-align: center;
+    }
+    .contact .sub { text-align: center; color: #666; margin-bottom: 36px; }
+    .form-wrap { max-width: 540px; margin: 0 auto; }
+    .form-group { margin-bottom: 20px; }
+    label { display: block; margin-bottom: 7px; font-weight: 600; font-size: 0.95rem; }
+    input, textarea {
+      width: 100%; padding: 11px 15px;
+      border: 1.5px solid #ddd; border-radius: 8px;
+      font-size: 1rem; outline: none; transition: border 0.2s;
+    }
+    input:focus, textarea:focus { border-color: #2d9e5f; }
+    input.error, textarea.error { border-color: #e53e3e; }
+    .msg { font-size: 0.83rem; margin-top: 5px; height: 16px; }
+    .msg.error   { color: #e53e3e; }
+    .msg.success { color: #2d9e5f; }
+    .submit-btn {
+      width: 100%; padding: 13px;
+      background: #1a6b3a; color: white;
+      border: none; border-radius: 8px;
+      font-size: 1rem; cursor: pointer;
+      transition: background 0.2s;
+    }
+    .submit-btn:hover { background: #2d9e5f; }
+    .form-success {
+      display: none; text-align: center;
+      color: #2d9e5f; font-size: 1.05rem;
+      margin-top: 18px; padding: 14px;
+      background: #f0fff4; border-radius: 8px;
+      border: 1px solid #9ae6b4;
+    }
+
+    footer {
+      background: #145a32; color: white;
+      text-align: center; padding: 24px;
+      font-size: 0.9rem; opacity: 0.9;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.9rem; }
+      .cards { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <div class="logo">🌿 Green Tech Hub</div>
+  <ul>
+    <li><a href="#solutions">Giải pháp</a></li>
+    <li><a href="#contact">Liên hệ</a></li>
+  </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>Technology for a Greener Future</h1>
+  <p>Nền tảng kết nối các giải pháp công nghệ bảo vệ môi trường</p>
+  <a href="#contact" class="hero-btn">Trở thành đối tác</a>
+</section>
+
+<!-- Solutions Section -->
+<section class="solutions" id="solutions">
+  <h2>Giải pháp của chúng tôi</h2>
+  <p class="sub">Ba hướng công nghệ xanh trọng tâm</p>
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon">☀️</div>
+      <h3>Solar Energy</h3>
+      <p>Hệ thống năng lượng mặt trời hiệu suất cao, tiết kiệm chi phí dài hạn.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">♻️</div>
+      <h3>Waste Management</h3>
+      <p>Giải pháp quản lý chất thải thông minh, giảm thiểu ô nhiễm môi trường.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">💧</div>
+      <h3>Smart Irrigation</h3>
+      <p>Hệ thống tưới tiêu tự động, tiết kiệm nước tối đa cho nông nghiệp.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Form -->
+<section class="contact" id="contact">
+  <h2>Liên hệ với chúng tôi</h2>
+  <p class="sub">Để lại thông tin, chúng tôi sẽ liên hệ tư vấn trong 24h</p>
+  <div class="form-wrap">
+    <form id="contactForm" novalidate>
+      <div class="form-group">
+        <label for="name">Họ và tên *</label>
+        <input type="text" id="name" placeholder="Nguyễn Văn A">
+        <div class="msg" id="nameMsg"></div>
+      </div>
+      <div class="form-group">
+        <label for="email">Email *</label>
+        <input type="email" id="email" placeholder="example@email.com">
+        <div class="msg" id="emailMsg"></div>
+      </div>
+      <div class="form-group">
+        <label for="message">Lời nhắn *</label>
+        <textarea id="message" rows="4" placeholder="Nội dung bạn muốn trao đổi..."></textarea>
+        <div class="msg" id="messageMsg"></div>
+      </div>
+      <button type="submit" class="submit-btn">Gửi thông tin</button>
+      <div class="form-success" id="formSuccess">
+        ✅ Gửi thành công! Chúng tôi sẽ liên hệ với bạn sớm nhất.
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Green Tech Hub – Technology for a Greener Future 🌿</p>
+</footer>
+
+<script>
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    let valid = true;
+
+    const name    = document.getElementById('name');
+    const email   = document.getElementById('email');
+    const message = document.getElementById('message');
+
+    function setError(field, msgId, text) {
+      field.className = 'error';
+      document.getElementById(msgId).textContent = text;
+      document.getElementById(msgId).className = 'msg error';
+    }
+    function clearError(field, msgId) {
+      field.className = '';
+      document.getElementById(msgId).textContent = '';
+      document.getElementById(msgId).className = 'msg';
+    }
+
+    if (!name.value.trim()) {
+      setError(name, 'nameMsg', 'Vui lòng nhập họ và tên.'); valid = false;
+    } else { clearError(name, 'nameMsg'); }
+
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email.value.trim())) {
+      setError(email, 'emailMsg', 'Email không đúng định dạng (ví dụ: abc@gmail.com)'); valid = false;
+    } else { clearError(email, 'emailMsg'); }
+
+    if (!message.value.trim()) {
+      setError(message, 'messageMsg', 'Vui lòng nhập lời nhắn.'); valid = false;
+    } else { clearError(message, 'messageMsg'); }
+
+    if (valid) {
+      document.getElementById('formSuccess').style.display = 'block';
+      this.reset();
+    }
+  });
+</script>
+</body>
+</html>
